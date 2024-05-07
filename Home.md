@@ -5,12 +5,11 @@ Die Hochschule RheinMain in Partnerschaft mit der Naturkundliche Vereinigung Lan
 
 Ziel des Projekts ist es, Daten über die Umgebungsbedingungen im Überwinterungskeller zu sammeln und das Verhalten der Fledermäuse zu analysieren. Die gesammelten Daten sollen zu wissenschaftlichen Zwecken sowie zum Naturschutz verwendet werden.
 
-# Aufgaben 
-*  Lichtschranken Prototyp aufbauen und testen
-*  Vorort in Langenhagen: Ausmessen, planen und Installation 
-*  Entwurf und Entwickeln des GUI für den Windows PC und Eventuelle Anpassung der Microcontroller-Software
-*  Installation des Systems in Langenhagen
-
+# Aufgaben
+*  Aufbau und Test eines Lichtschranksystems zur Zählung von Fledermäusen
+*  Vor-Ort-Einsatz in Langenhagen: Vermessung, Planung und Installation des Lichtschranksystems
+*  Entwurf und Entwicklung der GUI für den Windows-PC sowie ggf. Anpassung der Microcontroller-Software
+* Installation des Systems vor Ort in Langenhagen
 
 
 
